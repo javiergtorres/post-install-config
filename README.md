@@ -133,7 +133,7 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
-  Here I'm on the Departments page, and I'll click "Add New Department". I'll be creating a new department called "SysAdmins". Departments will be for ticket visibility, different departments will be able to view specific tickets designated for specific departments.
+   Okay, so now I want to configure Departments. Worth noting, I'm still under the agents tab, but under that I'll click the "departments" button. Here I'm on the Departments page, and I'll click "Add New Department". I'll be creating a new department called "SysAdmins". Departments will be for ticket visibility, different departments will be able to view specific tickets designated for specific departments.
 </p>
 
 <p>
