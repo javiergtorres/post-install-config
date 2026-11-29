@@ -55,7 +55,7 @@ Basically, osTicket is a system where people submit IT problems, and IT support 
 </p>
 
 <p>
-  First, I'm going to login in to Microsoft Azure. This is the first screen I see after logging in. From here, near the top of the screen where it says "Azure Services" it says "Virtual Machines". I'll click that to go to the virtual machines that I have already created beforehand. 
+  First, I'm going to login in to Microsoft Azure. This is the first screen I see after logging in. From here, near the top of the screen where it says "Azure Services" it says "Virtual Machines". I'll click that to go to the virtual machine that I have already created beforehand. 
 </p>
 
 <p>
