@@ -176,7 +176,7 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
-  Here I'm creating the "Online Banking" team, from here I"ll click "Create Team".
+  This is the screen that pops up to create a new team. Here I'm creating the "Online Banking" team, from here I"ll click "Create Team".
 </p>
 
 <p>
