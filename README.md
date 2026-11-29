@@ -308,15 +308,15 @@ Sev-C (Grace Period: 8 hours, Business Hours)
 --------------------------------------------------------------------------------------------------------------------
 
 
-Sev-A: for a really bad problem that affects a business in a really bad way and must be fixed ASAP!
+Sev-A: for a really bad problem that affects a business in a really bad way and must be fixed ASAP! In this example, if the ticket hasn't been resolved in an hour from when it was posted, the ticket will be considered overdue. Also the ticket must be worked on 24/7 until resolved. 
 
 
-Sev-B: for a slightly less bad problem
+Sev-B: for a slightly less bad problem. In this example, an employee would have 4 hours to fix the issue and if not completed by then, will be considered overdue. Also if needed, ticket canbe worked on 24/7 until completed.  
 
 
-Sev-C: for a problem that really isn't that bad
+Sev-C: for a problem that really isn't that bad. The ticket has 8 hours to be completed until considered overdue. This SLA is for very minor problems, so the ticket only needs to be worked on during business hours.
 
-The grace period is if the ticket hasn't been resolved by that hour amount it is considered overdue.
+The grace period is if the ticket hasn't been resolved by the specified hour amount it is considered overdue.
 </p>
 
 <p>
