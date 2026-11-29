@@ -325,7 +325,7 @@ The grace period is if the ticket hasn't been resolved by the specified hour amo
 </p>
 
 <p>
-  Configuring Sev-A.
+  Configuring Sev-A. I'll set everything to what I mentioned above, then click "Add Plan".
 </p>
 
 <p>
@@ -334,7 +334,7 @@ The grace period is if the ticket hasn't been resolved by the specified hour amo
 </p>
 
 <p>
-  Configuring Sev-B.
+  Configuring Sev-B. I'll set everything to what I mentioned above, then click "Add Plan".
 </p>
 
 <p>
@@ -343,7 +343,7 @@ The grace period is if the ticket hasn't been resolved by the specified hour amo
 </p>
 
 <p>
-  Configuring Sev-C.
+  Configuring Sev-C. I'll set everything to what I mentioned above, then click "Add Plan".
 </p>
 
 <p>
