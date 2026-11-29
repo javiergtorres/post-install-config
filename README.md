@@ -390,7 +390,7 @@ Other
 </p>
 
 <p>
-  Here I'm creating the "Business Critical Outage" Help Topic. Then I'll click "Add Topic". I'll be using this screen to create all the Help Topics. 
+  This is the screen that pops up to create Help Topics. Here I'm creating the "Business Critical Outage" Help Topic. Then I'll click "Add Topic". I'll be using this screen to create all the Help Topics. 
 </p>
 
 <p>
