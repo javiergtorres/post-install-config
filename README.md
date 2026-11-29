@@ -286,7 +286,7 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
-  Now I'm going to configure SLAs, which basically is how much time you have to do some specific task. Whether that's responding to a ticket, or completing a ticket, etc. For that, I'll go back to the Admin panel at the top of the screen. Then I click the "Manage" button, then "SLA". Then I click "Add new SLA plan".
+  Now I'm going to configure SLAs, which basically is the urgency of the business problem that has been addressed in the ticket and how much time you have to fix the problem, whether that's responding to a ticket, or completing a ticket, etc. For that, I'll go back to the Admin panel at the top of the screen. Then I click the "Manage" button, then "SLA". Then I click "Add new SLA plan".
 </p>
 
 <p>
