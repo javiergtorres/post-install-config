@@ -77,7 +77,9 @@ The software I'm using on my laptop is Garuda Linux. Here you can see I'm using 
 </p>
 
 <p>
-Here I have just logged in to the virtual machine. All I did was open a browser and pasted this link "http://localhost/osTicket/scp/login.php" into the browser bar. That will take me to the osTicket admin login screen. I'll type the username and password that I have already when I created the osTicket environment then I'll click "login". The scenario here is simulating if you just got to work and are logging in to your work computer. 
+Here I have just logged in to the virtual machine. All I did was open a browser and pasted this link "http://localhost/osTicket/scp/login.php" into the browser bar, and again this link only works because osTicket has already been set up on the virtual machine. 
+  
+  That will take me to the osTicket admin login screen. I'll type the username and password that I have already when I created the osTicket environment then I'll click "login". The scenario here is simulating if you just got to work and are logging in to your work computer. 
 </p>
 
 <h2>Configuring Roles </h2>
