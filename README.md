@@ -86,7 +86,7 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
-  From here I'll click the "Agents" button, then I'll click the "Roles" button. I'll create a "Supreme Admin" role. The point of Roles is for grouping permissions.
+ Ok I have just been logged in to osTicket. From here I'll click the "Agents" button, then I'll click the "Roles" button. I'll create a "Supreme Admin" role. The point of Roles is for grouping permissions.
 </p>
 
 <p>
@@ -104,7 +104,7 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
-  Here I'm creating a "Supreme Admin" role, and I'm going to give it all permissions to do everything. 
+  Here I'm creating a "Supreme Admin" role, and I'm going to give it all permissions to do everything in osTicket. You'll see in the screenshots all the specific permissions that will be granted to the "Supreme Admin".
 </p>
 
 <p>
