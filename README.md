@@ -54,7 +54,7 @@ Basically, osTicket is a system where people submit IT problems, and IT support 
 
 </p>
 <p>
-First thing, I created a Windows 11 virtual machine in Microsoft Azure and I have named it (osticket-vm). Beforehand, I have already setup osTicket on this virtual machine and will not go in to how it was setup. The focus of this lab is post-installion configurations.
+First thing I'll head to Microsoft Azure using this link: https://portal.azure.com, then I'll log in. I created a Windows 11 virtual machine in Microsoft Azure and I have named it (osticket-vm). Beforehand, I have already setup osTicket on this virtual machine and will not go in to how it was setup. The focus of this lab is post-installion configurations.
   
   I'll need the public IP address, username, and password of the virtual machine so I can use remote desktop to connect to the virtual machine. You can see the public IP address in the photo. 
 </p>
