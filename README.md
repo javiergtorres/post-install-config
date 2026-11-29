@@ -50,6 +50,15 @@ Basically, osTicket is a system where people submit IT problems, and IT support 
 <h2>Configuration Steps</h2>
 
 <p>
+  <img width="1580" height="822" alt="logging-in-to-microsoft-azure" src="https://github.com/user-attachments/assets/9abdecd4-a79e-4413-a540-d309c047d940" />
+
+</p>
+
+<p>
+  First, I'm going to login in to Microsoft Azure. This is the first screen I see after logging in. From here, near the top of the screen where it says "Azure Services" it says "Virtual Machines". I'll click that to go to the virtual machines that I have already created beforehand. 
+</p>
+
+<p>
 <img width="1906" height="859" alt="screenshot-microsoftazure-osticket-vm" src="https://github.com/user-attachments/assets/0416999a-ee6f-4135-acfc-f025093d8ef8" />
 
 </p>
