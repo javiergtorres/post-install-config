@@ -237,6 +237,10 @@ Here I have just logged in to the virtual machine. All I did was open a browser 
 </p>
 
 <p>
+  Once I have configured all the Agent settings to my liking, I'll click the "Create" button to create the agent. That will be the process for the next Agent as well.
+</p>
+
+<p>
   <img width="1846" height="1044" alt="creatingjohn-1" src="https://github.com/user-attachments/assets/832f1829-aa7a-41ee-a6d3-89374871a4ee" />
 
 </p>
